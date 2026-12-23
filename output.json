@@ -1,0 +1,256 @@
+{
+  "generated_at": "2026-12-23T15:03:07+00:00",
+  "llm": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b"
+  },
+  "totals": {
+    "domains": 3,
+    "succeeded": 3,
+    "total_tokens": 14666,
+    "estimated_cost_usd": 0.0
+  },
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "company_name": "Postman",
+      "company_overview": "Postman provides an API platform that enables developers and teams to design, test, mock, monitor, and manage APIs throughout their lifecycle. It also offers AI‑native tools such as the Context Graph, Fabric gateway, and Astropods to help agents and developers automate API workflows.",
+      "target_audience": "Developers and API teams building, testing, and managing APIs",
+      "contact_emails": [
+        "info@postman.com",
+        "info-jp@postman.com"
+      ],
+      "key_leadership": [],
+      "data_confidence_score": 0.65,
+      "confidence_breakdown": {
+        "llm_self_estimate": 0.7,
+        "completeness_check": 0.6,
+        "final": 0.65
+      },
+      "pages_crawled": [
+        {
+          "url": "https://www.postman.com/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 2746,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/solutions/partner-api-management/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 5944,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/company/press-media/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 3469,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/pricing/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 4759,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/solutions/api-lifecycle-management/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 6006,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/company/contact-us/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 1055,
+          "error": null
+        }
+      ],
+      "usage": {
+        "llm_calls": 1,
+        "prompt_tokens": 5911,
+        "completion_tokens": 763,
+        "total_tokens": 6674,
+        "estimated_cost_usd": 0.0
+      },
+      "warnings": [],
+      "duration_seconds": 157.23
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "company_name": "Supabase",
+      "company_overview": "Supabase is an open source Postgres development platform that provides a fully managed database, authentication, storage, realtime, edge functions, and vector search, all accessible via instant APIs. It enables developers and enterprises to build, scale, and secure applications quickly without managing infrastructure.",
+      "target_audience": "Developers and product teams building web, mobile, and AI applications",
+      "contact_emails": [],
+      "key_leadership": [
+        {
+          "name": "Seth",
+          "title": "Chief Innovation Officer",
+          "linkedin_url": null,
+          "linkedin_source": null
+        }
+      ],
+      "data_confidence_score": 0.62,
+      "confidence_breakdown": {
+        "llm_self_estimate": 0.6,
+        "completeness_check": 0.65,
+        "final": 0.62
+      },
+      "pages_crawled": [
+        {
+          "url": "https://supabase.com/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 2933,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/solutions/innovation-teams",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 5968,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/company",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 2115,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/support",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 493,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/pricing",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 6002,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/careers",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 5822,
+          "error": null
+        }
+      ],
+      "usage": {
+        "llm_calls": 1,
+        "prompt_tokens": 3380,
+        "completion_tokens": 627,
+        "total_tokens": 4007,
+        "estimated_cost_usd": 0.0
+      },
+      "warnings": [],
+      "duration_seconds": 140.01
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "success",
+      "company_name": "Vapi",
+      "company_overview": "Vapi provides a platform to build, deploy, and continuously improve voice AI agents, handling the underlying telephony and infrastructure. It offers orchestration, real-time monitoring, and enterprise‑grade configurability for scalable voice applications.",
+      "target_audience": "Enterprises and developers building voice AI agents",
+      "contact_emails": [
+        "support@vapi.ai"
+      ],
+      "key_leadership": [
+        {
+          "name": "Jason Mitura",
+          "title": "VP of Software Development",
+          "linkedin_url": null,
+          "linkedin_source": null
+        }
+      ],
+      "data_confidence_score": 0.9,
+      "confidence_breakdown": {
+        "llm_self_estimate": 0.95,
+        "completeness_check": 0.85,
+        "final": 0.9
+      },
+      "pages_crawled": [
+        {
+          "url": "https://vapi.ai/",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 2660,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/sales",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 458,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/pricing",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 3909,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/careers",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 2272,
+          "error": null
+        },
+        {
+          "url": "https://docs.vapi.ai/support",
+          "status_code": 200,
+          "ok": true,
+          "method": "httpx",
+          "chars": 1886,
+          "error": null
+        },
+        {
+          "url": "https://docs.vapi.ai/phone-systems/microsoft-teams",
+          "status_code": 200,
+          "ok": true,
+          "method": "playwright",
+          "chars": 5922,
+          "error": null
+        }
+      ],
+      "usage": {
+        "llm_calls": 1,
+        "prompt_tokens": 3445,
+        "completion_tokens": 540,
+        "total_tokens": 3985,
+        "estimated_cost_usd": 0.0
+      },
+      "warnings": [],
+      "duration_seconds": 165.15
+    }
+  ]
+}
