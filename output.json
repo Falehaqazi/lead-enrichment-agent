@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:03:56+00:00",
+  "generated_at": "2026-12-24T12:41:38+00:00",
   "llm": {
     "provider": "groq",
     "model": "openai/gpt-oss-120b"
@@ -7,26 +7,26 @@
   "totals": {
     "domains": 3,
     "succeeded": 3,
-    "total_tokens": 12088,
-    "estimated_cost_usd": 0.0
+    "total_tokens": 12103,
+    "estimated_cost_usd": 0.004723
   },
   "results": [
     {
       "domain": "postman.com",
       "status": "success",
       "company_name": "Postman",
-      "company_overview": "Postman provides an API platform that enables developers and teams to design, test, mock, monitor, and manage APIs throughout their lifecycle. It also offers AI‑native tools such as the Context Graph, Fabric gateway, and Astropods to support agents and automated workflows.",
+      "company_overview": "Postman provides an API platform that lets developers design, test, mock, monitor, and manage APIs throughout their entire lifecycle. It also offers AI-native tools such as the Context Graph, Fabric gateway, and Astropods to support agents and automated workflows.",
       "target_audience": "Developers and API teams building and managing APIs",
       "contact_emails": [
         "info@postman.com",
         "info-jp@postman.com"
       ],
       "key_leadership": [],
-      "data_confidence_score": 0.6,
+      "data_confidence_score": 0.65,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.6,
+        "llm_self_estimate": 0.7,
         "completeness_check": 0.6,
-        "final": 0.6
+        "final": 0.65
       },
       "pages_crawled": [
         {
@@ -41,7 +41,7 @@
           "url": "https://www.postman.com/solutions/partner-api-management/",
           "status_code": 200,
           "ok": true,
-          "method": "playwright",
+          "method": "httpx",
           "chars": 5944,
           "error": null
         },
@@ -49,8 +49,8 @@
           "url": "https://www.postman.com/company/press-media/",
           "status_code": 200,
           "ok": true,
-          "method": "playwright",
-          "chars": 3469,
+          "method": "httpx",
+          "chars": 5980,
           "error": null
         },
         {
@@ -81,19 +81,19 @@
       "usage": {
         "llm_calls": 1,
         "prompt_tokens": 3351,
-        "completion_tokens": 754,
-        "total_tokens": 4105,
-        "estimated_cost_usd": 0.0
+        "completion_tokens": 833,
+        "total_tokens": 4184,
+        "estimated_cost_usd": 0.001697
       },
       "warnings": [],
-      "duration_seconds": 88.48
+      "duration_seconds": 228.26
     },
     {
       "domain": "supabase.com",
       "status": "success",
       "company_name": "Supabase",
-      "company_overview": "Supabase provides a fully managed Postgres database platform with built-in authentication, storage, realtime, edge functions, and auto‑generated APIs, enabling developers to build and scale applications without managing infrastructure. It offers open‑source tools and enterprise‑grade security and compliance, targeting developers and innovation teams building AI‑powered and full‑stack applications.",
-      "target_audience": "Developers and innovation teams building full‑stack or AI‑powered applications",
+      "company_overview": "Supabase is an open source Postgres development platform that provides a fully managed database, authentication, storage, realtime, edge functions, and vector search, all accessible via instant APIs. It enables developers and enterprises to build, scale, and secure applications without managing infrastructure.",
+      "target_audience": "Developers and product teams building web, mobile, and AI applications",
       "contact_emails": [],
       "key_leadership": [
         {
@@ -103,11 +103,11 @@
           "linkedin_source": null
         }
       ],
-      "data_confidence_score": 0.62,
+      "data_confidence_score": 0.7,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.6,
+        "llm_self_estimate": 0.75,
         "completeness_check": 0.65,
-        "final": 0.62
+        "final": 0.7
       },
       "pages_crawled": [
         {
@@ -139,7 +139,7 @@
           "status_code": 200,
           "ok": true,
           "method": "playwright",
-          "chars": 523,
+          "chars": 525,
           "error": null
         },
         {
@@ -161,19 +161,19 @@
       ],
       "usage": {
         "llm_calls": 1,
-        "prompt_tokens": 3388,
-        "completion_tokens": 572,
-        "total_tokens": 3960,
-        "estimated_cost_usd": 0.0
+        "prompt_tokens": 3387,
+        "completion_tokens": 533,
+        "total_tokens": 3920,
+        "estimated_cost_usd": 0.001496
       },
       "warnings": [],
-      "duration_seconds": 89.5
+      "duration_seconds": 229.16
     },
     {
       "domain": "vapi.ai",
       "status": "success",
       "company_name": "Vapi",
-      "company_overview": "Vapi provides a platform to build, deploy, and continuously improve voice AI agents, handling infrastructure, orchestration, monitoring, and enterprise‑grade configurability. It enables enterprises to create voice agents that scale to millions of calls with sub‑500 ms latency and built‑in AI guardrails.",
+      "company_overview": "Vapi provides a platform for building, deploying, and managing voice AI agents that handle phone calls and conversational interactions. The platform offers real-time monitoring, orchestration, and enterprise‑grade features such as scalability, compliance, and AI guardrails.",
       "target_audience": "Enterprises and developers building voice AI agents",
       "contact_emails": [
         "support@vapi.ai"
@@ -229,7 +229,7 @@
           "url": "https://docs.vapi.ai/support",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
+          "method": "playwright",
           "chars": 1886,
           "error": null
         },
@@ -245,12 +245,12 @@
       "usage": {
         "llm_calls": 1,
         "prompt_tokens": 3445,
-        "completion_tokens": 578,
-        "total_tokens": 4023,
-        "estimated_cost_usd": 0.0
+        "completion_tokens": 554,
+        "total_tokens": 3999,
+        "estimated_cost_usd": 0.00153
       },
       "warnings": [],
-      "duration_seconds": 119.64
+      "duration_seconds": 263.03
     }
   ]
 }

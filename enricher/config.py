@@ -24,7 +24,7 @@ PROVIDER_KEY_VARS: dict[str, str] = {
 
 DEFAULT_MODELS: dict[str, str] = {
     "openai": "gpt-4o-mini",
-    "groq": "llama-3.3-70b-versatile",
+    "groq": "openai/gpt-oss-120b",
     "together": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
     "ollama": "llama3.1",
 }

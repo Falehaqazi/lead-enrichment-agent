@@ -86,7 +86,7 @@ copy .env.example .env
 | Variable | Required | What it does |
 |---|---|---|
 | `LLM_PROVIDER` | yes | `groq` (default), `openai`, `together` or `ollama` |
-| `LLM_MODEL` | no | Defaults to `llama-3.3-70b-versatile` on Groq, `gpt-4o-mini` on OpenAI |
+| `LLM_MODEL` | no | Defaults to `openai/gpt-oss-120b` on Groq, `gpt-4o-mini` on OpenAI |
 | `GROQ_API_KEY` / `OPENAI_API_KEY` / `TOGETHER_API_KEY` | yes | Key for the provider you picked. Groq keys are free at console.groq.com |
 | `LLM_BASE_URL` | no | Any other OpenAI-compatible endpoint |
 | `TAVILY_API_KEY` | no | Turns on the LinkedIn search bonus (free tier at tavily.com) |

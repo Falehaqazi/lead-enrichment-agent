@@ -8,6 +8,8 @@ from .models import Usage
 
 # USD per 1M tokens (input, output). Public list prices; edit or override via env.
 PRICES_PER_MILLION: dict[str, tuple[float, float]] = {
+    "openai/gpt-oss-120b": (0.33, 0.71),
+    "openai/gpt-oss-20b": (0.17, 0.36),
     "llama-3.3-70b-versatile": (0.59, 0.79),
     "llama-3.1-8b-instant": (0.05, 0.08),
     "gpt-4o-mini": (0.15, 0.60),
