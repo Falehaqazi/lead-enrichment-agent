@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 from .cleaner import CleanPage, Link, clean_html
 from .config import Settings
 from .crawler import Fetcher, FetchResult
-from .discovery import classify, guessed_urls, pick_subpages
+from .discovery import classify, guessed_urls, is_company_page, pick_subpages
 from .llm import LLMClient, LLMError
 from .models import CompanyProfile, DomainResult, LeaderOut, PageResult, Status
 from .search import LinkedInSearch
@@ -70,7 +70,7 @@ def _norm_url(u: str) -> str:
     return u.lower().split("?")[0].rstrip("/").replace("://www.", "://")
 
 
-def verify_profile(profile: CompanyProfile, context: str, emails: list[str], linkedin: list[Link]) -> tuple[list[str], list[LeaderOut], list[str]]:
+def verify_profile(profile: CompanyProfile, context: str, emails: list[str], linkedin: list[Link], company_text: str) -> tuple[list[str], list[LeaderOut], list[str]]:
     """Drop anything the model can't back up with the crawled content."""
     warnings: list[str] = []
     lower_ctx = context.lower()
@@ -86,6 +86,10 @@ def verify_profile(profile: CompanyProfile, context: str, emails: list[str], lin
     for person in profile.key_leadership:
         if person.name.lower() not in lower_ctx:
             warnings.append(f"Dropped leader not named in the content: {person.name}")
+            continue
+        # People quoted on homepages and solution pages are usually customers, not staff.
+        if person.name.lower() not in company_text.lower():
+            warnings.append(f"Dropped {person.name}: not named on the company's own about or team pages")
             continue
         url, source = None, None
         if person.linkedin_url:
@@ -203,7 +207,8 @@ async def enrich_domain(
             result.warnings.append(f"LLM extraction failed: {e}")
             return result
 
-        final_emails, leaders, warnings = verify_profile(profile, context, emails, linkedin)
+        company_text = "\n".join(p.text for p in pages if is_company_page(p.url))
+        final_emails, leaders, warnings = verify_profile(profile, context, emails, linkedin, company_text)
         result.company_name = profile.company_name
         result.company_overview = profile.company_overview
         result.target_audience = profile.target_audience

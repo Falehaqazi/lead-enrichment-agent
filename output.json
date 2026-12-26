@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:52:01+00:00",
+  "generated_at": "2026-12-26T06:55:49+00:00",
   "llm": {
     "provider": "groq",
     "model": "openai/gpt-oss-120b"
@@ -7,26 +7,26 @@
   "totals": {
     "domains": 3,
     "succeeded": 3,
-    "total_tokens": 12025,
-    "estimated_cost_usd": 0.004655
+    "total_tokens": 12133,
+    "estimated_cost_usd": 0.004733
   },
   "results": [
     {
       "domain": "postman.com",
       "status": "success",
       "company_name": "Postman",
-      "company_overview": "Postman provides an API platform that enables developers and teams to design, test, mock, monitor, and manage APIs throughout their lifecycle. It also offers AI‑native tools such as the Context Graph, Fabric gateway, and Astropods to help agents and applications interact with APIs securely and at scale.",
-      "target_audience": "Developers, API teams, and enterprises building and operating APIs",
+      "company_overview": "Postman provides an API platform that enables developers and teams to design, test, mock, monitor, and manage APIs throughout their lifecycle. It also offers AI‑native tools such as the Context Graph, Fabric gateway, and Astropods to help agents and applications discover, secure, and orchestrate API interactions.",
+      "target_audience": "Developers, API teams, and product partners building and managing APIs",
       "contact_emails": [
         "info@postman.com",
         "info-jp@postman.com"
       ],
       "key_leadership": [],
-      "data_confidence_score": 0.69,
+      "data_confidence_score": 0.7,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.78,
+        "llm_self_estimate": 0.8,
         "completeness_check": 0.6,
-        "final": 0.69
+        "final": 0.7
       },
       "pages_crawled": [
         {
@@ -81,33 +81,26 @@
       "usage": {
         "llm_calls": 1,
         "prompt_tokens": 3361,
-        "completion_tokens": 667,
-        "total_tokens": 4028,
-        "estimated_cost_usd": 0.001583
+        "completion_tokens": 671,
+        "total_tokens": 4032,
+        "estimated_cost_usd": 0.001586
       },
       "warnings": [],
-      "duration_seconds": 96.6
+      "duration_seconds": 69.11
     },
     {
       "domain": "supabase.com",
       "status": "success",
       "company_name": "Supabase",
-      "company_overview": "Supabase provides a fully managed Postgres database platform with built-in authentication, storage, edge functions, realtime, and vector search, delivering instant REST and GraphQL APIs. It enables developers and enterprises to build, scale, and secure applications without managing infrastructure.",
-      "target_audience": "Developers and product teams building modern applications, including AI and enterprise workloads",
+      "company_overview": "Supabase provides a fully managed Postgres database platform with built‑in authentication, storage, real‑time sync, edge functions and instant REST/GraphQL APIs, enabling developers to build, scale and secure applications without managing infrastructure. It is open source, offers SOC 2, HIPAA and GDPR compliance, and integrates with AI tools and popular frameworks for rapid prototyping to production.",
+      "target_audience": "Developers and product teams building web, mobile or AI applications who need a complete backend platform",
       "contact_emails": [],
-      "key_leadership": [
-        {
-          "name": "Seth",
-          "title": "Chief Innovation Officer",
-          "linkedin_url": null,
-          "linkedin_source": null
-        }
-      ],
-      "data_confidence_score": 0.7,
+      "key_leadership": [],
+      "data_confidence_score": 0.5,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.75,
-        "completeness_check": 0.65,
-        "final": 0.7
+        "llm_self_estimate": 0.6,
+        "completeness_check": 0.4,
+        "final": 0.5
       },
       "pages_crawled": [
         {
@@ -139,7 +132,7 @@
           "status_code": 200,
           "ok": true,
           "method": "playwright",
-          "chars": 532,
+          "chars": 529,
           "error": null
         },
         {
@@ -161,36 +154,29 @@
       ],
       "usage": {
         "llm_calls": 1,
-        "prompt_tokens": 3400,
-        "completion_tokens": 619,
-        "total_tokens": 4019,
-        "estimated_cost_usd": 0.001561
+        "prompt_tokens": 3399,
+        "completion_tokens": 703,
+        "total_tokens": 4102,
+        "estimated_cost_usd": 0.001621
       },
       "warnings": [],
-      "duration_seconds": 69.08
+      "duration_seconds": 37.6
     },
     {
       "domain": "vapi.ai",
       "status": "success",
       "company_name": "Vapi",
-      "company_overview": "Vapi provides a platform for building, deploying, and managing voice AI agents with real‑time monitoring, orchestration, and enterprise‑grade configurability. The service handles telephony infrastructure, integrates with tools like Microsoft Teams, and scales to millions of calls with sub‑500 ms latency.",
+      "company_overview": "Vapi provides a platform to build, deploy, and continuously improve voice AI agents, handling the underlying infrastructure so teams can go from prompt to production quickly. The platform offers orchestration, real-time monitoring, and enterprise‑grade configurability for scalable voice applications.",
       "target_audience": "Enterprises and developers building voice AI agents",
       "contact_emails": [
         "support@vapi.ai"
       ],
-      "key_leadership": [
-        {
-          "name": "Jason Mitura",
-          "title": "VP of Software Development",
-          "linkedin_url": null,
-          "linkedin_source": null
-        }
-      ],
-      "data_confidence_score": 0.89,
+      "key_leadership": [],
+      "data_confidence_score": 0.78,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.93,
-        "completeness_check": 0.85,
-        "final": 0.89
+        "llm_self_estimate": 0.95,
+        "completeness_check": 0.6,
+        "final": 0.78
       },
       "pages_crawled": [
         {
@@ -221,8 +207,8 @@
           "url": "https://vapi.ai/careers",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
-          "chars": 2272,
+          "method": "playwright",
+          "chars": 2490,
           "error": null
         },
         {
@@ -245,12 +231,14 @@
       "usage": {
         "llm_calls": 1,
         "prompt_tokens": 3455,
-        "completion_tokens": 523,
-        "total_tokens": 3978,
-        "estimated_cost_usd": 0.001511
+        "completion_tokens": 544,
+        "total_tokens": 3999,
+        "estimated_cost_usd": 0.001526
       },
-      "warnings": [],
-      "duration_seconds": 80.54
+      "warnings": [
+        "Dropped Jason Mitura: not named on the company's own about or team pages"
+      ],
+      "duration_seconds": 44.68
     }
   ]
 }

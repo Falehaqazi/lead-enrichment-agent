@@ -36,6 +36,7 @@ class FakeLLM:
                 Leader(name="Priya Raman", title="Co-founder & CEO", linkedin_url="https://linkedin.com/in/priya-raman-acme"),
                 Leader(name="Daniel Okafor", title="Co-founder & CTO", linkedin_url="https://linkedin.com/in/made-up"),
                 Leader(name="Bob Invented", title="CFO"),
+                Leader(name="Carla Mendes", title="VP of Platform"),  # a customer quoted on the homepage
             ],
             data_confidence_score=0.9,
         )
@@ -82,6 +83,7 @@ def test_full_run_extracts_and_verifies(server):
     assert priya.linkedin_url == "https://www.linkedin.com/in/priya-raman-acme/" and priya.linkedin_source == "website"
     assert daniel.linkedin_url is None
     assert any("Bob Invented" in w for w in r.warnings)
+    assert any("Carla Mendes" in w and "about or team pages" in w for w in r.warnings)
     assert 0.0 <= r.data_confidence_score <= 1.0
     assert r.confidence_breakdown["llm_self_estimate"] == 0.9
 

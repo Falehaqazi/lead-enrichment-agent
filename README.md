@@ -169,4 +169,5 @@ The tests run offline against a small fake website served locally (including a b
 
 - Sites behind aggressive bot protection may still block the headless browser; those domains come back as `failed` with the reason.
 - Leadership is only as good as what the site publishes. Many product sites have no team page, so `key_leadership` can be empty without the search bonus.
+- Leaders are kept only if they are named on the company's own about or team pages. This keeps out customers quoted in testimonials, but it also drops a founder who is named only on the homepage.
 - Cost figures use list prices in `enricher/cost.py` and are estimates.

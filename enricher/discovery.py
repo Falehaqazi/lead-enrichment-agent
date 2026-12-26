@@ -94,3 +94,17 @@ def guessed_urls(base_url: str, covered: set[str]) -> list[str]:
         if group not in covered:
             out.extend(root + p for p in paths)
     return out
+
+
+_COMPANY_SEGMENTS = {
+    "about", "about-us", "company", "team", "our-team", "leadership", "founders",
+    "people", "management", "our-story", "story", "who-we-are",
+}
+
+
+def is_company_page(url: str) -> bool:
+    """True for pages where a company introduces its own staff, like /about or /company/leadership.
+
+    Matches whole path segments, so /solutions/innovation-teams doesn't count as a team page.
+    """
+    return any(seg in _COMPANY_SEGMENTS for seg in urlparse(url).path.lower().split("/"))
