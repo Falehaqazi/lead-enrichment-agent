@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:43:54+00:00",
+  "generated_at": "2026-12-26T06:52:01+00:00",
   "llm": {
     "provider": "groq",
     "model": "openai/gpt-oss-120b"
@@ -7,8 +7,8 @@
   "totals": {
     "domains": 3,
     "succeeded": 3,
-    "total_tokens": 11949,
-    "estimated_cost_usd": 0.004602
+    "total_tokens": 12025,
+    "estimated_cost_usd": 0.004655
   },
   "results": [
     {
@@ -16,7 +16,7 @@
       "status": "success",
       "company_name": "Postman",
       "company_overview": "Postman provides an API platform that enables developers and teams to design, test, mock, monitor, and manage APIs throughout their lifecycle. It also offers AI‑native tools such as the Context Graph, Fabric gateway, and Astropods to help agents and applications interact with APIs securely and at scale.",
-      "target_audience": "Developers, API teams, and businesses building and managing APIs",
+      "target_audience": "Developers, API teams, and enterprises building and operating APIs",
       "contact_emails": [
         "info@postman.com",
         "info-jp@postman.com"
@@ -81,19 +81,19 @@
       "usage": {
         "llm_calls": 1,
         "prompt_tokens": 3361,
-        "completion_tokens": 660,
-        "total_tokens": 4021,
-        "estimated_cost_usd": 0.001578
+        "completion_tokens": 667,
+        "total_tokens": 4028,
+        "estimated_cost_usd": 0.001583
       },
       "warnings": [],
-      "duration_seconds": 70.14
+      "duration_seconds": 96.6
     },
     {
       "domain": "supabase.com",
       "status": "success",
       "company_name": "Supabase",
-      "company_overview": "Supabase provides a fully managed Postgres database platform with built‑in authentication, real‑time, storage, edge functions and auto‑generated REST/GraphQL APIs, enabling developers to build and scale applications without managing infrastructure. It is an open‑source Firebase alternative for developers and enterprises building modern web, mobile, and AI applications.",
-      "target_audience": "Developers and product teams building modern web, mobile, and AI applications who need a full backend platform",
+      "company_overview": "Supabase provides a fully managed Postgres database platform with built-in authentication, storage, edge functions, realtime, and vector search, delivering instant REST and GraphQL APIs. It enables developers and enterprises to build, scale, and secure applications without managing infrastructure.",
+      "target_audience": "Developers and product teams building modern applications, including AI and enterprise workloads",
       "contact_emails": [],
       "key_leadership": [
         {
@@ -139,7 +139,7 @@
           "status_code": 200,
           "ok": true,
           "method": "playwright",
-          "chars": 524,
+          "chars": 532,
           "error": null
         },
         {
@@ -161,19 +161,19 @@
       ],
       "usage": {
         "llm_calls": 1,
-        "prompt_tokens": 3398,
-        "completion_tokens": 500,
-        "total_tokens": 3898,
-        "estimated_cost_usd": 0.001476
+        "prompt_tokens": 3400,
+        "completion_tokens": 619,
+        "total_tokens": 4019,
+        "estimated_cost_usd": 0.001561
       },
       "warnings": [],
-      "duration_seconds": 59.33
+      "duration_seconds": 69.08
     },
     {
       "domain": "vapi.ai",
       "status": "success",
       "company_name": "Vapi",
-      "company_overview": "Vapi provides a platform to build, deploy, and continuously improve voice AI agents, handling the underlying telephony and infrastructure. It offers orchestration, real‑time monitoring, and enterprise‑grade configurability for scalable voice applications.",
+      "company_overview": "Vapi provides a platform for building, deploying, and managing voice AI agents with real‑time monitoring, orchestration, and enterprise‑grade configurability. The service handles telephony infrastructure, integrates with tools like Microsoft Teams, and scales to millions of calls with sub‑500 ms latency.",
       "target_audience": "Enterprises and developers building voice AI agents",
       "contact_emails": [
         "support@vapi.ai"
@@ -221,8 +221,8 @@
           "url": "https://vapi.ai/careers",
           "status_code": 200,
           "ok": true,
-          "method": "playwright",
-          "chars": 2490,
+          "method": "httpx",
+          "chars": 2272,
           "error": null
         },
         {
@@ -245,12 +245,12 @@
       "usage": {
         "llm_calls": 1,
         "prompt_tokens": 3455,
-        "completion_tokens": 575,
-        "total_tokens": 4030,
-        "estimated_cost_usd": 0.001548
+        "completion_tokens": 523,
+        "total_tokens": 3978,
+        "estimated_cost_usd": 0.001511
       },
       "warnings": [],
-      "duration_seconds": 87.82
+      "duration_seconds": 80.54
     }
   ]
 }
