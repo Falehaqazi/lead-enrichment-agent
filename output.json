@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:41:38+00:00",
+  "generated_at": "2026-12-26T06:43:54+00:00",
   "llm": {
     "provider": "groq",
     "model": "openai/gpt-oss-120b"
@@ -7,26 +7,26 @@
   "totals": {
     "domains": 3,
     "succeeded": 3,
-    "total_tokens": 12103,
-    "estimated_cost_usd": 0.004723
+    "total_tokens": 11949,
+    "estimated_cost_usd": 0.004602
   },
   "results": [
     {
       "domain": "postman.com",
       "status": "success",
       "company_name": "Postman",
-      "company_overview": "Postman provides an API platform that lets developers design, test, mock, monitor, and manage APIs throughout their entire lifecycle. It also offers AI-native tools such as the Context Graph, Fabric gateway, and Astropods to support agents and automated workflows.",
-      "target_audience": "Developers and API teams building and managing APIs",
+      "company_overview": "Postman provides an API platform that enables developers and teams to design, test, mock, monitor, and manage APIs throughout their lifecycle. It also offers AI‑native tools such as the Context Graph, Fabric gateway, and Astropods to help agents and applications interact with APIs securely and at scale.",
+      "target_audience": "Developers, API teams, and businesses building and managing APIs",
       "contact_emails": [
         "info@postman.com",
         "info-jp@postman.com"
       ],
       "key_leadership": [],
-      "data_confidence_score": 0.65,
+      "data_confidence_score": 0.69,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.7,
+        "llm_self_estimate": 0.78,
         "completeness_check": 0.6,
-        "final": 0.65
+        "final": 0.69
       },
       "pages_crawled": [
         {
@@ -41,7 +41,7 @@
           "url": "https://www.postman.com/solutions/partner-api-management/",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
+          "method": "playwright",
           "chars": 5944,
           "error": null
         },
@@ -49,7 +49,7 @@
           "url": "https://www.postman.com/company/press-media/",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
+          "method": "playwright",
           "chars": 5980,
           "error": null
         },
@@ -57,7 +57,7 @@
           "url": "https://www.postman.com/pricing/",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
+          "method": "playwright",
           "chars": 4759,
           "error": null
         },
@@ -65,7 +65,7 @@
           "url": "https://www.postman.com/solutions/api-lifecycle-management/",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
+          "method": "playwright",
           "chars": 6006,
           "error": null
         },
@@ -73,27 +73,27 @@
           "url": "https://www.postman.com/company/contact-us/",
           "status_code": 200,
           "ok": true,
-          "method": "httpx",
+          "method": "playwright",
           "chars": 1055,
           "error": null
         }
       ],
       "usage": {
         "llm_calls": 1,
-        "prompt_tokens": 3351,
-        "completion_tokens": 833,
-        "total_tokens": 4184,
-        "estimated_cost_usd": 0.001697
+        "prompt_tokens": 3361,
+        "completion_tokens": 660,
+        "total_tokens": 4021,
+        "estimated_cost_usd": 0.001578
       },
       "warnings": [],
-      "duration_seconds": 228.26
+      "duration_seconds": 70.14
     },
     {
       "domain": "supabase.com",
       "status": "success",
       "company_name": "Supabase",
-      "company_overview": "Supabase is an open source Postgres development platform that provides a fully managed database, authentication, storage, realtime, edge functions, and vector search, all accessible via instant APIs. It enables developers and enterprises to build, scale, and secure applications without managing infrastructure.",
-      "target_audience": "Developers and product teams building web, mobile, and AI applications",
+      "company_overview": "Supabase provides a fully managed Postgres database platform with built‑in authentication, real‑time, storage, edge functions and auto‑generated REST/GraphQL APIs, enabling developers to build and scale applications without managing infrastructure. It is an open‑source Firebase alternative for developers and enterprises building modern web, mobile, and AI applications.",
+      "target_audience": "Developers and product teams building modern web, mobile, and AI applications who need a full backend platform",
       "contact_emails": [],
       "key_leadership": [
         {
@@ -139,7 +139,7 @@
           "status_code": 200,
           "ok": true,
           "method": "playwright",
-          "chars": 525,
+          "chars": 524,
           "error": null
         },
         {
@@ -161,19 +161,19 @@
       ],
       "usage": {
         "llm_calls": 1,
-        "prompt_tokens": 3387,
-        "completion_tokens": 533,
-        "total_tokens": 3920,
-        "estimated_cost_usd": 0.001496
+        "prompt_tokens": 3398,
+        "completion_tokens": 500,
+        "total_tokens": 3898,
+        "estimated_cost_usd": 0.001476
       },
       "warnings": [],
-      "duration_seconds": 229.16
+      "duration_seconds": 59.33
     },
     {
       "domain": "vapi.ai",
       "status": "success",
       "company_name": "Vapi",
-      "company_overview": "Vapi provides a platform for building, deploying, and managing voice AI agents that handle phone calls and conversational interactions. The platform offers real-time monitoring, orchestration, and enterprise‑grade features such as scalability, compliance, and AI guardrails.",
+      "company_overview": "Vapi provides a platform to build, deploy, and continuously improve voice AI agents, handling the underlying telephony and infrastructure. It offers orchestration, real‑time monitoring, and enterprise‑grade configurability for scalable voice applications.",
       "target_audience": "Enterprises and developers building voice AI agents",
       "contact_emails": [
         "support@vapi.ai"
@@ -186,11 +186,11 @@
           "linkedin_source": null
         }
       ],
-      "data_confidence_score": 0.9,
+      "data_confidence_score": 0.89,
       "confidence_breakdown": {
-        "llm_self_estimate": 0.95,
+        "llm_self_estimate": 0.93,
         "completeness_check": 0.85,
-        "final": 0.9
+        "final": 0.89
       },
       "pages_crawled": [
         {
@@ -244,13 +244,13 @@
       ],
       "usage": {
         "llm_calls": 1,
-        "prompt_tokens": 3445,
-        "completion_tokens": 554,
-        "total_tokens": 3999,
-        "estimated_cost_usd": 0.00153
+        "prompt_tokens": 3455,
+        "completion_tokens": 575,
+        "total_tokens": 4030,
+        "estimated_cost_usd": 0.001548
       },
       "warnings": [],
-      "duration_seconds": 263.03
+      "duration_seconds": 87.82
     }
   ]
 }

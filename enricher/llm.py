@@ -27,7 +27,7 @@ Rules:
 - company_overview: exactly two sentences, plain and specific, about what the company does.
 - target_audience: who the product is built for, in one short phrase or sentence.
 - contact_emails: only addresses that appear in the content or in the "Emails found" list. Never guess an address.
-- key_leadership: people named in the content with a role (founders, executives, team members).
+- key_leadership: people who work at this company and are named in the content with a role. Skip anyone quoted in a customer testimonial or case study.
   Use a LinkedIn URL only if it appears in the "LinkedIn links found" list and clearly belongs to that person; else null.
 - data_confidence_score (0.0 to 1.0): 0.9+ when overview, audience, emails and named leaders are all well supported;
   around 0.5 to 0.7 when only overview and audience are supported; below 0.4 when the content was thin or blocked.
